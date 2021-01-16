@@ -55,19 +55,19 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 * Anytime a new MP Committer Nomination arrives at the MP Committer mailing list > microprofile-dev@eclipse.org > **private email** that message gets forwarded to the MicroProfile Community.
 * MicroProfile recognizes code & non-code contributions as equally important. 
 
-* The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
+>  The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
 
 ** In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
 
 1. Leveling the field, no special treatment. Show-up and do the work as everyone else does. The Becoming a Committer Road + MP processes are a good start. 
-*  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee is likely to earn an MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's actions and the Committers' code. The Organization/Employer cannot control that Committer access should she/he changes employment.
+***  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee is likely to earn an MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's actions and the Committers' code. The Organization/Employer cannot control that Committer access should she/he changes employment.
 
 2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access **is withdrawn** when the Organization leaves the MPWG.
 
 **Organization submits**
 
-**  Submit the name and email address of the employee that will use the commit status to the MPWG mailing list
-** [MicroProfile Committee Representatives + Organizations Assigned Committers](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
+** Submit the name and email address of the employee that will use the commit status to the MPWG mailing list
+** That individual is listed in the [MicroProfile Committee Representatives + Organizations Assigned Committers sheet](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
 
 ## MPWG Steering Committee - The Body
 
