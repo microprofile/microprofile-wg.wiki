@@ -18,27 +18,27 @@ The legal agreements below are signed and completed between the Individual or th
 * [MPWG Participant Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement.pdf)> required for organizations. [MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php) `yearly USD fees applies`.
 
 
-* [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become Committers.  `The cost is `.  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
+* [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become Committers.  `The cost is $0`. >  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
 
-The MicroProfile ecosystem doesn't assume that an MP contributor's employer will join the Eclipse Foundation and the MPWG to allow the Individual contributor to enjoy keeping an MP committer status.  The Consent Agreement ( `is a 2-page Agreement created in Feb 2020 via the Jakarta EE Working Group`) provides anyone in the Eclipse Community the flexibility to enjoy its independent committer status to keep it without barriers.   
+The MicroProfile ecosystem doesn't assume that an MP contributor's employer will join the Eclipse Foundation and the MPWG to allow the Individual contributor to keeping his/her MP committer status.  The Consent Agreement `is a 2-page Agreement created in Feb 2020 via the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without barriers.   
 
-**Communicating with the MP Community about the Legal step matters or issues with delays, etc.**
+**Communicating & connecting early with the MicroProfile community matters greatly**
+Pushing transparency to the MicroProfile ecosystem applies to all MicroProfilers.
+
+If you are an Organization, the MicroProfile Community expects you to announce the legal agreement submission **promptly** via the  MP google forum.  There is no need to wait for the countersign agreement to return to you. 
 
 ## Subscribe to the public mailing lists:
 1. microprofile@googlegroups.com      
 
-[MicroProfile Community Forum `(01/2021: +1220 members)` ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this mailing list.  
+[MicroProfile Community Forum `01/2021: +1220 members` ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this community mailing list.  
 
 2. microprofile-marketing@googlegroups.com 
 
-[MicroProfile Marketing Forum `(01/2021: + 21 members)`](https://groups.google.com/g/microprofile-marketing) If you are not a developer yet you want to contribute to anything related to business operations, this is the email forum for you. 
+[MicroProfile Marketing Forum `01/2021: + 21 members`](https://groups.google.com/g/microprofile-marketing) For developers and business contributors.  If you are not a developer yet you wish to contribute to anything related to MicroProfile business & operations, this is the email forum for you. You can become a MP Committer as MicroProfile recognizes all forms of contributions. 
 
 3. microprofile-wg@eclipse.org 
 
-[MicroProfile Working Group - Eclipse forum `(01/2021: + 54 members)`](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes.   If you are an assigned member of the MPWG Steering Committee, **you must** subscribe with a formal email address ( that of your employer or that linked with your Eclipse Github ID account) 
-
-
-If you are an Organization, the MicroProfile Community expects & welcomes you to announce the legal agreement submission **promptly** via its MP google forum.  There is no need to wait for the countersign agreement to return to you. 
+[MicroProfile Working Group - Eclipse forum `01/2021: + 54 members`](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes.   If you are an assigned member of the MPWG Steering Committee, **you must** subscribe with a formal email address ( that of your employer or that linked with your Eclipse Github ID account) 
 
 
 ## **Once the Legal-work is completed**:
