@@ -6,9 +6,10 @@ Thank you for being ready to commit your time & resources to the MicroProfile Pr
 
 ## MicroProfile Working Group Charter
 
-[MPWG Charter ](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
+* [MPWG Charter ](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
+* The MPWG uses the calendar year: ` January 1st to December 31st`
 
-As a member of the MPWG, you have agreed to uphold the Charter each time to contribute to the MicroProfile project. 
+As a member of the MPWG, you have agreed to uphold the MPWG Charter each time to contribute to the MicroProfile project. 
 
 ## Communicating 
 
@@ -20,6 +21,7 @@ Pushing/Policing the transparency of processes and how it applies to the MicroPr
 * There is no need to wait for the countersigned agreement to return to you to inform the MP community via its google forum about the legal agreement submission **promptly**. 
 
 ## Legal Agreements:
+
 Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org
 
 The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation. 
@@ -27,19 +29,48 @@ The legal agreements below are signed and completed between the Individual or th
 * [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. `The cost is $0.` 
 
 
-*  [Eclipse Membership Agreement](https://www.eclipse.org/org/documents/eclipse_membership_agreement.pdf)> required for organizations, for-profit or not-for-profit, that wish to join the Eclipse community or/& Working Group Project(s). [Eclipse Foundation Membership Fees](https://www.eclipse.org/membership/#tab-fees) need to be paid yearly. 
+*  [Eclipse Membership Agreement](https://www.eclipse.org/org/documents/eclipse_membership_agreement.pdf)> required for organizations, for-profit or not-for-profit, that wish to join the Eclipse community or/& Working Group Project(s). [Eclipse Foundation Membership](https://www.eclipse.org/membership/#tab-fees) `Euro fees need to be paid yearly`. 
 
 
 * [MPWG Participant Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement.pdf)> required for organizations. [MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php) `yearly USD fees applies`.
 
 
-* [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become Committers.  `The cost is $0`. >  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
+* [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become MicroProfile Committers.  `The cost is $0`. >  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
 
-The MicroProfile ecosystem doesn't assume that an MP contributor's employer will join the Eclipse Foundation and the MPWG to allow the Individual contributor to keeping his/her MP committer status.  The Consent Agreement `is a 2-page Agreement created in Feb 2020 via the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without barriers.  
+The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without legal or economical barriers.  
 
 ## MPWG Committer Status
 
-Through the years, the MicroProfile community has chosen to keep its Committer Nominations transparent while using the Eclipse Foundation Committer guidance.   
+Throughout the years, the MicroProfile community has chosen to keep its Committer Nominations transparent while using the Eclipse Foundation [Becoming a Committer ](https://www.eclipse.org/membership/become_a_member/committer.php). 
+
+* Anytime a new MP Committer Nomination arrives at the MP Committer mailing list > microprofile-dev@eclipse.org > **private email** that message gets forwarded to the MicroProfile Community.
+* MicroProfile recognizes code & non-code contributions as equally important. 
+
+* The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
+
+* In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
+1. Leveling the field, by merit and working with MicroProfilers and showing with results the value-added by the contributions, as a constant through time. The committer access is earned by merit and protected.
+2. Use the **1 **committer-seat as stated in the MP Charter. The seat-committer access is lost if the Organization leaves the MPWG.
+
+## MPWG Steering Committee - The Body
+
+* The Body is the Steward and as such, it does its best to keep its power in check. The Contributing Community is the driving force in everything MicroProfile. **By Community, For Community**! 
+* The Body meets a minimum of 4 times per year. 
+* There is no hierarchy, no bosses.
+* Anyone can attend the calls and contribute to the discussion as stated in the MPWG Charter
+
+## MPWG Committer Representative
+
+* The MicroProfile community is presented by 1 Independent-MicroProfile Committer
+* The Rep nominations and Elections process uses the MPWG calendar year with Q4 re-started the process of elections.
+* The Committer Rep has a seat in the MPWG Steering Committee. **The Committer Rep can never use a Proxy.**
+* The Rep ensures that there are processes in place such as tracing & transparency enabling him/her to proactively gather the community feedback before the Body requires votes.
+*  The Rep can be fired by Committers' Resolution
+
+## MicroProfile Working Group Specification Process
+
+The MicroProfile Working Group exists to ensure that the MicroProfile Releases follow the MicroProfile Specification Process (MPSP)
+It is the responsibility of the Steering Committee to undertake all measures that ensure the MPSP compliance. 
 
 ## Subscribe to the public mailing lists:
 1. microprofile@googlegroups.com      
@@ -65,33 +96,36 @@ Your Organization must choose a Primary and Alternate as the 2 members participa
 
 ## Gain access to MPWG systems:
 
-MicroProfile Admin Access across the MP ecosystem is tracked in a [Admin Inventory Sheet](https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=2015643674)> Joining the MPWG doesn’t mean you have achieved access to the MP INFRA. 
+MicroProfile Admin Access across the MP ecosystem is tracked in a [Admin Inventory Sheet](https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=2015643674)
 
+Joining the MPWG doesn’t mean you have achieved access to the MP INFRA. 
 
 **The access goes by earned merit through your actions & work**
 
-
 Any member assigned to the Steering Committee gains “edit- access” to:
+
 * [MP-Working Group Repository](https://github.com/microprofile/microprofile-wg) `Ask for access by submitting an` [MPWG Issue](https://github.com/microprofile/microprofile-wg/issues)
-* [MP- Working Drive Folder](https://drive.google.com/drive/u/0/folders/1z2tIF_qbfPAmfdIK0Dz06nuNYwRNL9CJ)> public view. `Ask for access by submitting a `[marketing git issue](https://github.com/eclipse/microprofile-marketing)
-* [MPWG- External Drive](https://drive.google.com/drive/folders/0AOuIrb7SMIlZUk9PVA) managed in conjunction with the EMO as a requirement under the EF_WGroups. ` Submit an “edit-access” request via the MPWG email. `
+
+* [MP- Working Drive Folder](https://drive.google.com/drive/u/0/folders/1z2tIF_qbfPAmfdIK0Dz06nuNYwRNL9CJ)> **public view**. `Ask for access by submitting a `[marketing git issue](https://github.com/eclipse/microprofile-marketing)
+
+* [MPWG- External Drive](https://drive.google.com/drive/folders/0AOuIrb7SMIlZUk9PVA)> **public view** managed in conjunction with the EMO as it is a requirement under the Eclipse Working Groups process. ` Submit an “edit-access” request via the MPWG email. `
 
 ## Expectations from the MPWG towards you to: 
 
-* Keep in mind at all times the MicroProfile Working Group Charter
+* Keep in mind at all times the [MicroProfile Working Group Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
 * Have a GitHub account & use it
 * Be comfortable with public & open-communications public that are recorded
 * Ask questions via MP forums
 * Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles)to your internal calendar and set reminders to attend diverse project meetings
 * Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
 
-## Organization Member delivers to the MPWG
+## Member delivers to the MPWG
 
-### Required items:
+### Organizations required items:
 1. MPWG website page: Submit your company logo in the [(MPWG Drive)](https://drive.google.com/drive/u/0/folders/1T8-qm8q0vb-94g4J2JifCEkM8FlaV0Hk)by informing via a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues) created by you.
 2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues)
 
-### All Members: Optional Recommended, `nice to have` items:
+### All Members optional recommended, `nice to have` items:
 * Blogging about your onboarding into MicroProfile
 * Becoming an MP WordPress [Content Contributor/Editor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
 * Participate as interviewee & interviewer in the [MicroProfiler to MicroProfiler Onboarding Interview Blog Series](https://github.com/eclipse/microprofile-marketing/wiki/GUIDELINES:-Onboarding-into-MicroProfile-Interview)
@@ -107,7 +141,7 @@ If we wanted to keep everyone happy, we wouldn't be contributing to Open-Source.
 **MicroProfilers’ goal is to create value**
 
 Solving issues requires skills, high confidence levels, and the ability to stay grounded. 
-Humility to accept what we know leads to greater empathy when collaborating with others.  
+Humility to accept what we know **`(check the 4 questions below) `** leads to greater empathy when collaborating with others.  
 Proactively learning, humility, and confidence are the best companions for any open-source ecosystem where respect is everything.
 
 When providing or receiving feedback, especially when the MicroProfiler adamantly disagree(s) with major/minor issues, how much are you willing to understand the other side of the arguments alongside your own arguments? Let's remember to direct feedback on the actions completed. Feedback should never be seen or taken as a personal attack.
@@ -119,7 +153,7 @@ The four questions below have the power to lower our “**pickiness**” to try 
 3. What are the limits of what we have tried so far?
 4. Do you have the freedom to quit?  
 
-Let's have fun, together! 
+## **Let's have fun, together! **
 
 
 
