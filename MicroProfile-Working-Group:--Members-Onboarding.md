@@ -4,6 +4,21 @@ Thank you for being ready to commit your time & resources to the MicroProfile Pr
 
 ***
 
+## MicroProfile Working Group Charter
+
+[MPWG Charter ](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
+
+As a member of the MPWG, you have agreed to uphold the Charter each time to contribute to the MicroProfile project. 
+
+## Communicating 
+
+Pushing/Policing the transparency of processes and how it applies to the MicroProfile ecosystem is the responsibility of all MicroProfilers.
+
+**Communicating & connecting early with the MicroProfile community matters**
+
+* If you are an Organization, the MicroProfile Community expects you to introduce yourself, your interests in the technology...  
+* There is no need to wait for the countersigned agreement to return to you to inform the MP community via its google forum about the legal agreement submission **promptly**. 
+
 ## Legal Agreements:
 Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org
 
@@ -20,12 +35,11 @@ The legal agreements below are signed and completed between the Individual or th
 
 * [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become Committers.  `The cost is $0`. >  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
 
-The MicroProfile ecosystem doesn't assume that an MP contributor's employer will join the Eclipse Foundation and the MPWG to allow the Individual contributor to keeping his/her MP committer status.  The Consent Agreement `is a 2-page Agreement created in Feb 2020 via the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without barriers.   
+The MicroProfile ecosystem doesn't assume that an MP contributor's employer will join the Eclipse Foundation and the MPWG to allow the Individual contributor to keeping his/her MP committer status.  The Consent Agreement `is a 2-page Agreement created in Feb 2020 via the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without barriers.  
 
-**Communicating & connecting early with the MicroProfile community matters greatly**
-Pushing transparency to the MicroProfile ecosystem applies to all MicroProfilers.
+## MPWG Committer Status
 
-If you are an Organization, the MicroProfile Community expects you to announce the legal agreement submission **promptly** via the  MP google forum.  There is no need to wait for the countersign agreement to return to you. 
+Through the years, the MicroProfile community has chosen to keep its Committer Nominations transparent while using the Eclipse Foundation Committer guidance.   
 
 ## Subscribe to the public mailing lists:
 1. microprofile@googlegroups.com      
