@@ -8,6 +8,7 @@ Thank you for being ready to commit your time & resources to the MicroProfile Pr
 
 * [MPWG Charter ](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
 * The MPWG uses the calendar year: ` January 1st to December 31st`
+* MicroProfile Working Group [website page](https://microprofile.io/workinggroup/)
 
 As a member of the MPWG, you have agreed to uphold the MPWG Charter each time to contribute to the MicroProfile project. 
 
