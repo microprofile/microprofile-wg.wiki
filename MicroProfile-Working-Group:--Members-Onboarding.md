@@ -25,9 +25,12 @@ Pushing/Policing the transparency of processes and how it applies to the MicroPr
 
 ## Legal Agreements:
 
-Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org
+1. Review the agreements, 
+2. Ask questions to the MicroProfile community 
+3. Improve the agreements by submitting "bugs" to fix issues with any Eclipse Agreement via [Bugzilla for Working Groups](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Working%20Groups&component=MicroProfile) 
 
-The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation. 
+The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation.
+Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org 
 
 * [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. `The cost is $0.` 
 
@@ -46,15 +49,25 @@ The MicroProfile ecosystem doesn't assume that an independent MicroProfile contr
 
 Throughout the years, the MicroProfile community has chosen to keep its Committer Nominations transparent while using the Eclipse Foundation [Becoming a Committer Road](https://www.eclipse.org/membership/become_a_member/committer.php). 
 
+* Only MicroProfile Committers can submit [Committer Nominations](https://projects.eclipse.org/projects/technology.microprofile/nominate/CM) to formally thank MicroProfile Contributors for their efforts in the ecosystem. 
+* The Nomination criteria is focused on formal examples of tasks completed that have been instrumental to MicroProfile.
+* Earning the MP Committer status takes trust, time, and actions that show the Contributor's commitment to being a part of the MP ecosystem 
 * Anytime a new MP Committer Nomination arrives at the MP Committer mailing list > microprofile-dev@eclipse.org > **private email** that message gets forwarded to the MicroProfile Community.
 * MicroProfile recognizes code & non-code contributions as equally important. 
 
 * The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
 
-* In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
-1. Leveling the field, no special treatment, following the Becoming a Committer Road + MP processes.  `For example`, the organization assigns resources who by merit, like any other independent contributor, work in a flat structure showing with results their value-added by open-contributions. Such a committer earned status is earned by merit and protected by the individual's actions. The Organization cannot control that Committer access if she or he changes employment. 
+** In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
 
-2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access is lost if the Organization leaves the MPWG.
+1. Leveling the field, no special treatment. Show-up and do the work as everyone else does. The Becoming a Committer Road + MP processes are a good start. 
+*  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee is likely to earn an MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's actions and the Committers' code. The Organization/Employer cannot control that Committer access should she/he changes employment.
+
+2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access **is withdrawn** when the Organization leaves the MPWG.
+
+**Organization submits**
+
+**  Submit the name and email address of the employee that will use the commit status to the MPWG mailing list
+** [MicroProfile Committee Representatives + Organizations Assigned Committers](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
 
 ## MPWG Steering Committee - The Body
 
@@ -158,7 +171,7 @@ The four questions below have the power to lower our “**pickiness**” to try 
 3. What are the limits of what we have tried so far?
 4. Do you have the freedom to quit?  
 
-## **Let's have fun, together! **
+## **Let's have fun, together**
 
 
 
