@@ -25,18 +25,26 @@ The MicroProfile ecosystem doesn't assume that an MP contributor's employer will
 **Communicating with the MP Community about the Legal step matters or issues with delays, etc.**
 
 ## Subscribe to the public mailing lists:
-1. microprofile@googlegroups.com [MicroProfile Community Forum `(01/2021: +1220 members)` ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this mailing list.  
-2. microprofile-marketing@googlegroups.com [MicroProfile Marketing Forum `(01/2021: + 21 members)`](https://groups.google.com/g/microprofile-marketing) If you are not a developer yet you want to contribute to anything related to business operations, this is the email forum for you. 
-3. microprofile-wg@eclipse.org [MicroProfile Working Group - Eclipse forum `(01/2021: + 54 members)`](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes.   If you are an assigned member of the MPWG Steering Committee, **you must** subscribe with the formal email address ( that of your employer or that linked with your Github ID account) 
+1. microprofile@googlegroups.com      
+
+[MicroProfile Community Forum `(01/2021: +1220 members)` ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this mailing list.  
+2. microprofile-marketing@googlegroups.com 
+
+[MicroProfile Marketing Forum `(01/2021: + 21 members)`](https://groups.google.com/g/microprofile-marketing) If you are not a developer yet you want to contribute to anything related to business operations, this is the email forum for you. 
+3. microprofile-wg@eclipse.org 
+
+[MicroProfile Working Group - Eclipse forum `(01/2021: + 54 members)`](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes.   If you are an assigned member of the MPWG Steering Committee, **you must** subscribe with a formal email address ( that of your employer or that linked with your Eclipse Github ID account) 
 
 
 If you are an Organization, the MicroProfile Community expects & welcomes you to announce the legal agreement submission **promptly** via its MP google forum.  There is no need to wait for the countersign agreement to return to you. 
 
 
-**Once the Legal-work is completed**:
-your Organization must choose a Primary and Alternate as the 2 members participating in the MPWG Steering Committee. 
-* Submit the Admins’ contacts full names and formal email addresses to the MPWG email address `microprofile-wg@eclipse.org`.
-* When neither the Primary nor Alternate are available, your company can choose a Proxy to join Steering Committee meetings and vote. 
+## **Once the Legal-work is completed**:
+
+Your Organization must choose a Primary and Alternate as the 2 members participating in the MPWG Steering Committee. 
+
+* Submit the 2 Admins’ contacts full names and formal email addresses to the MPWG email address `microprofile-wg@eclipse.org`.
+* When neither the Primary nor Alternate are available, your company can choose **a Proxy** to join the Steering Committee meetings and also submit a vote. 
 
 
 ## Gain access to MPWG systems:
@@ -44,7 +52,7 @@ your Organization must choose a Primary and Alternate as the 2 members participa
 MicroProfile Admin Access across the MP ecosystem is tracked in a [Admin Inventory Sheet](https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=2015643674)> Joining the MPWG doesn’t mean you have achieved access to the MP INFRA. 
 
 
-**The access goes by earned merit through your actions & work.**
+**The access goes by earned merit through your actions & work**
 
 
 Any member assigned to the Steering Committee gains “edit- access” to:
@@ -52,22 +60,22 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 * [MP- Working Drive Folder](https://drive.google.com/drive/u/0/folders/1z2tIF_qbfPAmfdIK0Dz06nuNYwRNL9CJ)> public view. `Ask for access by submitting a `[marketing git issue](https://github.com/eclipse/microprofile-marketing)
 * [MPWG- External Drive](https://drive.google.com/drive/folders/0AOuIrb7SMIlZUk9PVA) managed in conjunction with the EMO as a requirement under the EF_WGroups. ` Submit an “edit-access” request via the MPWG email. `
 
-## Expectations from the MPWG towards you: 
+## Expectations from the MPWG towards you to: 
 
 * Keep in mind at all times the MicroProfile Working Group Charter
-* To have a GitHub account & use it
+* Have a GitHub account & use it
 * Be comfortable with public & open-communications public that are recorded
 * Ask questions via MP forums
 * Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles)to your internal calendar and set reminders to attend diverse project meetings
 * Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
 
-## Member Delivers to the MPWG
+## Member delivers to the MPWG
 
 ### Expected items:
 1. MPWG website page: Submit your company logo in the [(MPWG Drive)](https://drive.google.com/drive/u/0/folders/1T8-qm8q0vb-94g4J2JifCEkM8FlaV0Hk)by informing via a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues) created by you.
 2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues)
 
-### Optional Recommended deliverables:
+### Optional Recommended, `nice to have` items:
 * Blogging about your onboarding into MicroProfile
 * Becoming an MP WordPress [Content Contributor/Editor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
 * Participate as interviewee & interviewer in the [MicroProfiler to MicroProfiler Onboarding Interview Blog Series](https://github.com/eclipse/microprofile-marketing/wiki/GUIDELINES:-Onboarding-into-MicroProfile-Interview)
@@ -77,17 +85,18 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 
 ***
 # Remember:
-If we wanted to keep everyone happy, we wouldn't be contributing to Open-Source; we would be selling ice-cream instead. - Amelia! 
+If we wanted to keep everyone happy, we wouldn't be contributing to Open-Source.  We would be selling ice-cream instead. - Amelia!
+ 
 
-**MicroProfilers’ Goal is to create value. **
+**MicroProfilers’ goal is to create value**
 
-Solving issues requires skills, high confidence levels, and the ability to be and stay humble. 
-Humility to accept what we know and what we don’t know leads to greater empathy.  
-Proactively learning, humility, and confidence are the best companions for any open-source ecosystem where respect is the core.
+Solving issues requires skills, high confidence levels, and the ability to stay grounded. 
+Humility to accept what we know leads to greater empathy when collaborating with others.  
+Proactively learning, humility, and confidence are the best companions for any open-source ecosystem where respect is everything.
 
-When providing or receiving feedback, especially when the MicroProfiler adamantly disagree(s) with major/minor issues, how much are we willing to understand the other side of the arguments alongside our own arguments? Let's remember to direct feedback on the actions completed. Feedback should never be seen or taken as:  `she/he is out to get me or us`.
+When providing or receiving feedback, especially when the MicroProfiler adamantly disagree(s) with major/minor issues, how much are you willing to understand the other side of the arguments alongside your own arguments? Let's remember to direct feedback on the actions completed. Feedback should never be seen or taken as:  `she/he is out to get me`.
 
-The four questions below ought to be remembered. They have the power to lower our “**pickiness**” to try stuff and fail fast without shields.  The questions can increase our composure and enhance MicroProfiler's collaboration:
+The four questions below have the power to lower our “**pickiness**” to try stuff and fail fast without bothersome shields.  If kept in mind, they can increase our composure and enhance any MicroProfiler's collaboration:
 
 1. What are the limits on what I can do alone? 
 2. What are the limits of what I can bring to the table?
