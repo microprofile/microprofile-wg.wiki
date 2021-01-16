@@ -61,16 +61,17 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 
 ## MPWG Committer Representative
 
-* The MicroProfile community is presented by 1 Independent-MicroProfile Committer
-* The Rep nominations and Elections process uses the MPWG calendar year with Q4 re-started the process of elections.
+* The MicroProfile Committer [group](https://projects.eclipse.org/projects/technology.microprofile/who) is presented by 1 Independent-MicroProfile Committer
+* The Rep nominations and Elections process uses the MPWG calendar year with Q4 re-starting the election process.
 * The Committer Rep has a seat in the MPWG Steering Committee. **The Committer Rep can never use a Proxy.**
-* The Rep ensures that there are processes in place such as tracing & transparency enabling him/her to proactively gather the community feedback before the Body requires votes.
-*  The Rep can be fired by Committers' Resolution
+* The Rep ensures that there are processes in place such as tracing Committers' feedback & adding extra layers of transparency enabling him/her to proactively ensure that when a vote is needed, **that vote cast** represents the voices of MicroProfile Committers. 
+
+*  The Rep can lose its seat. It is the responsibility of the MicroProfile Committers group to held the Rep accountable.
 
 ## MicroProfile Working Group Specification Process
 
 The MicroProfile Working Group exists to ensure that the MicroProfile Releases follow the MicroProfile Specification Process (MPSP)
-It is the responsibility of the Steering Committee to undertake all measures that ensure the MPSP compliance. 
+**It is the responsibility of the Steering Committee to undertake all measures that ensure the MPSP compliance. **
 
 ## Subscribe to the public mailing lists:
 1. microprofile@googlegroups.com      
