@@ -19,7 +19,7 @@ Pushing/Policing the transparency of processes and how it applies to the MicroPr
 **Communicating & connecting early with the MicroProfile community matters**
 
 * If you are an Organization, the MicroProfile Community expects you to introduce yourself, your interests in the technology...  
-* There is no need to wait for the countersigned agreement to return to you to inform the MP community via its google forum about the legal agreement submission **promptly**. 
+* There is no need to wait for the countersigned agreement to return to you to inform the MP community, via its google forum, about the submission of the legal agreements and much more.  
 
 ## Legal Agreements:
 
@@ -42,7 +42,7 @@ The MicroProfile ecosystem doesn't assume that an independent MicroProfile contr
 
 ## MPWG Committer Status
 
-Throughout the years, the MicroProfile community has chosen to keep its Committer Nominations transparent while using the Eclipse Foundation [Becoming a Committer ](https://www.eclipse.org/membership/become_a_member/committer.php). 
+Throughout the years, the MicroProfile community has chosen to keep its Committer Nominations transparent while using the Eclipse Foundation [Becoming a Committer Road](https://www.eclipse.org/membership/become_a_member/committer.php). 
 
 * Anytime a new MP Committer Nomination arrives at the MP Committer mailing list > microprofile-dev@eclipse.org > **private email** that message gets forwarded to the MicroProfile Community.
 * MicroProfile recognizes code & non-code contributions as equally important. 
@@ -50,7 +50,8 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 * The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
 
 * In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
-1. Leveling the field, by merit and working with MicroProfilers and showing with results the value-added by the contributions, as a constant through time. The committer access is earned by merit and protected.
+1. Leveling the field, no special treatment, following the Becoming a Committer Road + MP processes.  `For example`, the organization assigns resources who by merit, like any other independent contributor, work in a flat structure showing with results their value-added by open-contributions. Such a committer earned status is earned by merit and protected by the individual's actions. The Organization cannot control that Committer access if she or he changes employement. 
+
 2. Use the **1 **committer-seat as stated in the MP Charter. The seat-committer access is lost if the Organization leaves the MPWG.
 
 ## MPWG Steering Committee - The Body
