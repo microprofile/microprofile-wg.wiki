@@ -44,7 +44,7 @@ Submit the agreements to the Eclipse Management Organization (EMO):  membership.
 
 * [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become MicroProfile Committers.  `The cost is $0`. >  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
 
-The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without legal or economical barriers.  
+> The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without legal or economical barriers.  
 
 ## MPWG Committer Status
 
@@ -62,12 +62,13 @@ In the MPWG, any Organization can choose to gain access to Committer Status by *
 
 1. Leveling the field, no special treatment. Show-up and do the work as everyone else does. The Becoming a Committer Road + MP processes are a good start. 
 
-*  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee is likely to earn an MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's actions and the Committers' code of welcoming a new member. _**The Organization/Employer cannot control that Committer access should she/he changes employment.**_
+*  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee's contributions are likely to earn the MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's contributions and the Committers' code of welcoming him/her as a new Committer member. 
+> _**The Organization/Employer cannot control that Committer access should she/he change employment or leaves the organization in the case of JUGs.**_
 
-2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access **is withdrawn** when/if the Organization leaves the MPWG.
+2. Use the 1 committer-seat as permitted by the MP Charter. The seat-committer access **is withdrawn** when/if the Organization leaves the MPWG.
 
 * Submit the name and email address of the employee that will use the 1 Organization's committer status access to the MPWG mailing list
-* That individual is listed in the [MicroProfile Committee Representatives + Organizations Assigned Committers sheet](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
+* The individual will be listed in the [MicroProfile Committee Representatives + Organizations Assigned Committers sheet](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
 
 ## MPWG Steering Committee - The Body
 
