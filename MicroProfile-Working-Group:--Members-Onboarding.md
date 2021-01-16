@@ -9,7 +9,7 @@ Submit the agreements to the Eclipse Management Organization (EMO):  membership.
 
 The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation. 
 
-* [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. `The cost is .` 
+* [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. `The cost is $0.` 
 
 
 *  [Eclipse Membership Agreement](https://www.eclipse.org/org/documents/eclipse_membership_agreement.pdf)> required for organizations, for-profit or not-for-profit, that wish to join the Eclipse community or/& Working Group Project(s). [Eclipse Foundation Membership Fees](https://www.eclipse.org/membership/#tab-fees) need to be paid yearly. 
@@ -28,9 +28,11 @@ The MicroProfile ecosystem doesn't assume that an MP contributor's employer will
 1. microprofile@googlegroups.com      
 
 [MicroProfile Community Forum `(01/2021: +1220 members)` ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this mailing list.  
+
 2. microprofile-marketing@googlegroups.com 
 
 [MicroProfile Marketing Forum `(01/2021: + 21 members)`](https://groups.google.com/g/microprofile-marketing) If you are not a developer yet you want to contribute to anything related to business operations, this is the email forum for you. 
+
 3. microprofile-wg@eclipse.org 
 
 [MicroProfile Working Group - Eclipse forum `(01/2021: + 54 members)`](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes.   If you are an assigned member of the MPWG Steering Committee, **you must** subscribe with a formal email address ( that of your employer or that linked with your Eclipse Github ID account) 
@@ -69,13 +71,13 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 * Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles)to your internal calendar and set reminders to attend diverse project meetings
 * Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
 
-## Member delivers to the MPWG
+## Organization Member delivers to the MPWG
 
-### Expected items:
+### Required items:
 1. MPWG website page: Submit your company logo in the [(MPWG Drive)](https://drive.google.com/drive/u/0/folders/1T8-qm8q0vb-94g4J2JifCEkM8FlaV0Hk)by informing via a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues) created by you.
 2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues)
 
-### Optional Recommended, `nice to have` items:
+### All Members: Optional Recommended, `nice to have` items:
 * Blogging about your onboarding into MicroProfile
 * Becoming an MP WordPress [Content Contributor/Editor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
 * Participate as interviewee & interviewer in the [MicroProfiler to MicroProfiler Onboarding Interview Blog Series](https://github.com/eclipse/microprofile-marketing/wiki/GUIDELINES:-Onboarding-into-MicroProfile-Interview)
@@ -94,7 +96,7 @@ Solving issues requires skills, high confidence levels, and the ability to stay 
 Humility to accept what we know leads to greater empathy when collaborating with others.  
 Proactively learning, humility, and confidence are the best companions for any open-source ecosystem where respect is everything.
 
-When providing or receiving feedback, especially when the MicroProfiler adamantly disagree(s) with major/minor issues, how much are you willing to understand the other side of the arguments alongside your own arguments? Let's remember to direct feedback on the actions completed. Feedback should never be seen or taken as:  `she/he is out to get me`.
+When providing or receiving feedback, especially when the MicroProfiler adamantly disagree(s) with major/minor issues, how much are you willing to understand the other side of the arguments alongside your own arguments? Let's remember to direct feedback on the actions completed. Feedback should never be seen or taken as a personal attack.
 
 The four questions below have the power to lower our “**pickiness**” to try stuff and fail fast without bothersome shields.  If kept in mind, they can increase our composure and enhance any MicroProfiler's collaboration:
 
@@ -103,7 +105,7 @@ The four questions below have the power to lower our “**pickiness**” to try 
 3. What are the limits of what we have tried so far?
 4. Do you have the freedom to quit?  
 
-
+Let's have fun, together! 
 
 
 
