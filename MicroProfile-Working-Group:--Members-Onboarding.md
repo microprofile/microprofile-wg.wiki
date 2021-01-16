@@ -50,9 +50,9 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 * The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
 
 * In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
-1. Leveling the field, no special treatment, following the Becoming a Committer Road + MP processes.  `For example`, the organization assigns resources who by merit, like any other independent contributor, work in a flat structure showing with results their value-added by open-contributions. Such a committer earned status is earned by merit and protected by the individual's actions. The Organization cannot control that Committer access if she or he changes employement. 
+1. Leveling the field, no special treatment, following the Becoming a Committer Road + MP processes.  `For example`, the organization assigns resources who by merit, like any other independent contributor, work in a flat structure showing with results their value-added by open-contributions. Such a committer earned status is earned by merit and protected by the individual's actions. The Organization cannot control that Committer access if she or he changes employment. 
 
-2. Use the **1 **committer-seat as stated in the MP Charter. The seat-committer access is lost if the Organization leaves the MPWG.
+2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access is lost if the Organization leaves the MPWG.
 
 ## MPWG Steering Committee - The Body
 
@@ -65,7 +65,7 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 
 * The MicroProfile Committer [group](https://projects.eclipse.org/projects/technology.microprofile/who) is presented by 1 Independent-MicroProfile Committer
 * The Rep nominations and Elections process uses the MPWG calendar year with Q4 re-starting the election process.
-* The Committer Rep has a seat in the MPWG Steering Committee. **The Committer Rep can never use a Proxy.**
+* The Committer Rep has a seat in the MPWG Steering Committee. **The Committer Rep can never use a Proxy**
 * The Rep ensures that there are processes in place such as tracing Committers' feedback & adding extra layers of transparency enabling him/her to proactively ensure that when a vote is needed, **that vote cast** represents the voices of MicroProfile Committers. 
 
 *  The Rep can lose its seat. It is the responsibility of the MicroProfile Committers group to held the Rep accountable.
@@ -73,7 +73,7 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 ## MicroProfile Working Group Specification Process
 
 The MicroProfile Working Group exists to ensure that the MicroProfile Releases follow the MicroProfile Specification Process (MPSP)
-**It is the responsibility of the Steering Committee to undertake all measures that ensure the MPSP compliance. **
+**It is the responsibility of the Steering Committee to undertake all measures that ensure the MPSP compliance**
 
 ## Subscribe to the public mailing lists:
 1. microprofile@googlegroups.com      
@@ -82,7 +82,7 @@ The MicroProfile Working Group exists to ensure that the MicroProfile Releases f
 
 2. microprofile-marketing@googlegroups.com 
 
-[MicroProfile Marketing Forum `01/2021: + 21 members`](https://groups.google.com/g/microprofile-marketing) For developers and business contributors.  If you are not a developer yet you wish to contribute to anything related to MicroProfile business & operations, this is the email forum for you. You can become a MP Committer as MicroProfile recognizes all forms of contributions. 
+[MicroProfile Marketing Forum `01/2021: + 21 members`](https://groups.google.com/g/microprofile-marketing) For developers and business contributors.  If you are not a developer yet you wish to contribute to anything related to MicroProfile business & operations, this is the email forum for you. You can become an MP Committer because MicroProfile recognizes all forms of contributions. 
 
 3. microprofile-wg@eclipse.org 
 
@@ -105,7 +105,7 @@ Joining the MPWG doesn’t mean you have achieved access to the MP INFRA.
 
 **The access goes by earned merit through your actions & work**
 
-Any member assigned to the Steering Committee gains “edit- access” to:
+Any member assigned to the Steering Committee gains “edit-access” to:
 
 * [MP-Working Group Repository](https://github.com/microprofile/microprofile-wg) `Ask for access by submitting an` [MPWG Issue](https://github.com/microprofile/microprofile-wg/issues)
 
@@ -115,11 +115,12 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 
 ## Expectations from the MPWG towards you to: 
 
-* Keep in mind at all times the [MicroProfile Working Group Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
+* Show up and add value
+* Keep in mind at all times when MP Contributing the [MicroProfile Working Group Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
 * Have a GitHub account & use it
-* Be comfortable with public & open-communications public that are recorded
+* Be comfortable with public & open-communications that are recorded
 * Ask questions via MP forums
-* Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles)to your internal calendar and set reminders to attend diverse project meetings
+* Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles) to your internal calendar and set reminders to attend diverse project meetings
 * Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
 
 ## Member delivers to the MPWG
@@ -128,7 +129,7 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 1. MPWG website page: Submit your company logo in the [(MPWG Drive)](https://drive.google.com/drive/u/0/folders/1T8-qm8q0vb-94g4J2JifCEkM8FlaV0Hk)by informing via a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues) created by you.
 2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues)
 
-### All Members optional recommended, `nice to have` items:
+### All Members `nice to have` items:
 * Blogging about your onboarding into MicroProfile
 * Becoming an MP WordPress [Content Contributor/Editor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
 * Participate as interviewee & interviewer in the [MicroProfiler to MicroProfiler Onboarding Interview Blog Series](https://github.com/eclipse/microprofile-marketing/wiki/GUIDELINES:-Onboarding-into-MicroProfile-Interview)
@@ -140,7 +141,6 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 # Remember:
 If we wanted to keep everyone happy, we wouldn't be contributing to Open-Source.  We would be selling ice-cream instead. - Amelia!
  
-
 **MicroProfilers’ goal is to create value**
 
 Solving issues requires skills, high confidence levels, and the ability to stay grounded. 
