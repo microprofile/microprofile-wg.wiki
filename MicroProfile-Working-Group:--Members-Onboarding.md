@@ -2,7 +2,7 @@ Welcome, MicroProfile Contributor, Committer, Guest, or Organization.
 
 Thank you for being ready to commit your time & resources to the MicroProfile Project!
 
-_You can choose to provide improvements to this document by forking the repo and submitting small PRs for review. _
+_You can choose to provide improvements to this document by forking the repo and submitting small PRs for review_
 
 ***
 
