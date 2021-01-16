@@ -9,29 +9,32 @@ Submit the agreements to the Eclipse Management Organization (EMO):  membership.
 
 The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation. 
 
-* [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. The cost is $0. 
+* [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. `The cost is .` 
 
 
-*  [Eclipse Membership Agreement](https://www.eclipse.org/org/documents/eclipse_membership_agreement.pdf)> required for organizations, for-profit or not-for-profit, that wish to join the Eclipse community or Working Group Project(s). [Eclipse Foundation Membership Fees](https://www.eclipse.org/membership/#tab-fees) paid yearly apply.  
+*  [Eclipse Membership Agreement](https://www.eclipse.org/org/documents/eclipse_membership_agreement.pdf)> required for organizations, for-profit or not-for-profit, that wish to join the Eclipse community or/& Working Group Project(s). `[Eclipse Foundation Membership Fees](https://www.eclipse.org/membership/#tab-fees) need to be paid yearly.  `
 
 
-* [MPWG Participant Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement.pdf)> required for organizations. [MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php) yearly USD fees apply.
+* [MPWG Participant Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement.pdf)> required for organizations. `[MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php) yearly USD fees apply.`
 
 
-* [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become Committers.  The cost is $0. If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. The MPWG doesn't assume that an employer must join the Eclipse Foundation and the MPWG to allow the Individual contributor to help the MicroProfile ecosystem.  The Consent Agreement (2-page Agreement (Feb 2020) provides the flexibility to any Contributor who has earned its Independent committer to continue its contributions into MicroProfile without forcing its employer to join the ecosystem.  
+* [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become Committers.  `The cost is .` If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
+
+The MicroProfile ecosystem doesn't assume that an employer of a contributor will join the Eclipse Foundation and the MPWG to allow the Individual contributor to enjoy earning a committer status.  The Consent Agreement ( `is a 2-page Agreement created in Feb 2020 via the Jakarta EE Working Group`) that provides the Eclipse Community the flexibility for any Contributor who has rightfully earned his/her Independent committer status to keep it without barriers.   
 
 **Communicating with the MP Community about the Legal step matters or issues with delays, etc.**
 
 ## Subscribe to the public mailing lists:
-1. [MicroProfile Community Forum (01/2021: +1220 members) ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this mailing list. 
-2. [MicroProfile Marketing Forum (01/2021: + 21 members)](https://groups.google.com/g/microprofile-marketing)
-3. [MicroProfile Working Group - Eclipse forum (01/2021: + 54 members)](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes, etc. If you are a member of the MPWG Steering Committee, you must subscribe with the formal email address ( that of your employer or that linked with your Github ID account) 
+1. microprofile@googlegroups.com [MicroProfile Community Forum `(01/2021: +1220 members)` ](https://groups.google.com/g/microprofile). You could choose to have more than 1 email associated with this mailing list.  
+2. microprofile-marketing@googlegroups.com [MicroProfile Marketing Forum `(01/2021: + 21 members)`](https://groups.google.com/g/microprofile-marketing) If you are not a developer yet you want to contribute to anything related to business operations, this is the email forum for you. 
+3. microprofile-wg@eclipse.org [MicroProfile Working Group - Eclipse forum `(01/2021: + 54 members)`](https://accounts.eclipse.org/mailing-list/microprofile-wg)> required for Steering Committee votes.   `If you are an assigned member of the MPWG Steering Committee, **you must** subscribe with the formal email address ( that of your employer or that linked with your Github ID account)` 
 
 
 If you are an Organization, the MicroProfile Community expects you to announce the legal agreement submission **promptly** via its MP google forum.  There is no need to wait for the countersign agreement to return to you. 
 
 
-Once the Legal-work is completed your Organization needs to choose a primary and alternate as Admins to be formal members of the MPWG Steering Committee. Submit your Admins’ contacts full names and email addresses to the MP Working Group Eclipse email address.
+Once the Legal-work is completed, your Organization must choose a primary and alternate as the 2 members participating in the MPWG Steering Committee. 
+* Submit the Admins’ contacts full names and formal email addresses to the MPWG email address `microprofile-wg@eclipse.org`.
 
 Communicating promptly will provide you with access to the 3 mediums below: 
 
@@ -50,20 +53,20 @@ Any member assigned to the Steering Committee gains “edit- access” to:
 ## Expectations from the MPWG towards you: 
 
 * To have a GitHub account
-* Be comfortable with public/recorded communications 
-* Ask questions right away 
+* Be comfortable with open-communications public & recorded
+* Ask questions 
 * Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles)to your internal calendar and set reminders to attend diverse project meetings
-* Watch/contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
+* Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
 
-## Member Delivers
+## Member Delivers to the MPWG
 
 ### Expected items:
 1. MPWG website page: Submit your company logo in the [(MPWG Drive)](https://drive.google.com/drive/u/0/folders/1T8-qm8q0vb-94g4J2JifCEkM8FlaV0Hk)by informing via a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues) created by you.
 2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues)
 
-### Optional Recommended deliverable activities:
-* Blog about your onboarding into MicroProfile
-* Become an MP WordPress [Content Contributor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
+### Optional Recommended deliverables:
+* Blogging about your onboarding into MicroProfile
+* Becoming an MP WordPress [Content Contributor/Editor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
 * Participate as interviewee & interviewer in the [MicroProfiler to MicroProfiler Onboarding Interview Blog Series](https://github.com/eclipse/microprofile-marketing/wiki/GUIDELINES:-Onboarding-into-MicroProfile-Interview)
 * MPWG website page: Contributor/Committer [MicroProfiler Quote Guidelines](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)
 
