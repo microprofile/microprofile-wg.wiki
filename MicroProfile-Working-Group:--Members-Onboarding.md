@@ -16,12 +16,13 @@ As a member of the MPWG, you have agreed to uphold the MPWG Charter each time to
 
 ## Communicating 
 
-Pushing/Policing the transparency of processes and how it applies to the MicroProfile ecosystem is the responsibility of all MicroProfilers.
+Transparency of processes and how it applies to the MicroProfile ecosystem is the responsibility of all MicroProfilers.
 
-**Communicating & connecting early with the MicroProfile community matters**
+**Communicating & connecting early with the MicroProfile community matters to anyone interested in investing time in the MicroProfile ecosystem**
 
 * If you are an Organization, the MicroProfile Community expects you to introduce yourself, your interests in the technology...  
-* There is no need to wait for the countersigned agreement to return to you to inform the MP community, via its google forum, about the submission of the legal agreements and much more.  
+* There is no need to wait for the countersigned agreement to return to you to inform the MP community, via its google forum, about the submission of the legal agreements and much more. 
+* If you are a Contributor, saying Hi and stating why you care has value.  
 
 ## Legal Agreements:
 
@@ -57,17 +58,16 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 
 >  The [Eclipse Foundation Working Group Process](https://www.eclipse.org/org/workinggroups/process.php#:~:text=%20Eclipse%20Foundation%20Working%20Group%20Process%20%201,Group%20may%20define%20multiple%20levels%20of...%20More%20) requires that all Working Groups abide to assign at least 1 Committer seat to the Member Organizations. The how is decided by the Project itself during the drafting of the Project Charter. 
 
-** In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
+In the MPWG, any Organization can choose to gain access to Committer Status by **either**:
 
 1. Leveling the field, no special treatment. Show-up and do the work as everyone else does. The Becoming a Committer Road + MP processes are a good start. 
-***  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee is likely to earn an MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's actions and the Committers' code. The Organization/Employer cannot control that Committer access should she/he changes employment.
 
-2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access **is withdrawn** when the Organization leaves the MPWG.
+*  `For example`, the organization assigns employees who by merit, like any other independent contributor, work in MP-flat collaborative structure showing with results value-added by open-contributions. That employee is likely to earn an MP committer status, nominated by a Committer, voted by other Committers.  Such earned-by-merit status is protected by the individual's actions and the Committers' code of welcoming a new member. _**The Organization/Employer cannot control that Committer access should she/he changes employment.**_
 
-**Organization submits**
+2. Use the 1 committer-seat as stated in the MP Charter. The seat-committer access **is withdrawn** when/if the Organization leaves the MPWG.
 
-** Submit the name and email address of the employee that will use the commit status to the MPWG mailing list
-** That individual is listed in the [MicroProfile Committee Representatives + Organizations Assigned Committers sheet](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
+* Submit the name and email address of the employee that will use the 1 Organization's committer status access to the MPWG mailing list
+* That individual is listed in the [MicroProfile Committee Representatives + Organizations Assigned Committers sheet](https://docs.google.com/spreadsheets/d/11Bq3hmTmXFlMQIwNWHz5Qul_33CpLhWfX1q5uWeb4YE/edit?usp=drive_web&ouid=114847293878575863226)
 
 ## MPWG Steering Committee - The Body
 
@@ -83,7 +83,7 @@ Throughout the years, the MicroProfile community has chosen to keep its Committe
 * The Committer Rep has a seat in the MPWG Steering Committee. **The Committer Rep can never use a Proxy**
 * The Rep ensures that there are processes in place such as tracing Committers' feedback & adding extra layers of transparency enabling him/her to proactively ensure that when a vote is needed, **that vote cast** represents the voices of MicroProfile Committers. 
 
-*  The Rep can lose its seat. It is the responsibility of the MicroProfile Committers group to held the Rep accountable.
+>  The Rep can lose its seat. It is the responsibility of the MicroProfile Committers group to held the Rep accountable.
 
 ## MicroProfile Working Group Specification Process
 
@@ -114,11 +114,11 @@ Your Organization must choose a Primary and Alternate as the 2 members participa
 
 ## Gain access to MPWG systems:
 
-MicroProfile Admin Access across the MP ecosystem is tracked in a [Admin Inventory Sheet](https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=2015643674)
+MicroProfile Admin Access across its ecosystem is tracked in a [Admin Inventory Sheet](https://docs.google.com/spreadsheets/d/1bN00rsPpw54CnCjNHHdrty0bvSA5vi1ei7TDXSOf89o/edit#gid=2015643674)
 
 Joining the MPWG doesn’t mean you have achieved access to the MP INFRA. 
 
-**The access goes by earned merit through your actions & work**
+> **The access goes by earned merit through your actions & work**
 
 Any member assigned to the Steering Committee gains “edit-access” to:
 
@@ -169,7 +169,7 @@ The four questions below have the power to lower our “**pickiness**” to try 
 1. What are the limits on what I can do alone? 
 2. What are the limits of what I can bring to the table?
 3. What are the limits of what we have tried so far?
-4. Do you have the freedom to quit?  
+4. Do I have the freedom to quit?  
 
 ## **Let's have fun, together**
 
