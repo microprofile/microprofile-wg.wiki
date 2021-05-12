@@ -1,6 +1,6 @@
 
-May 11th, 2021 community call recording [MP twitter push](https://twitter.com/MicroProfileIO/status/1392526017512624135?s=20)
-David's MP community forum email May 11th, 2021 on [[microprofile] Long Running Actions and Patent Protection example](https://groups.google.com/g/microprofile/c/DD-xKPgSnr4)
+* May 11th, 2021 community call recording [MP twitter push](https://twitter.com/MicroProfileIO/status/1392526017512624135?s=20)
+* May 11th, 2021 David's MP community forum email [[microprofile] Long Running Actions and Patent Protection example](https://groups.google.com/g/microprofile/c/DD-xKPgSnr4)
 
 **DISCLAIMER:** The information provided in this document does not, and is not intended to, constitute legal advice; instead, all information available inside are for general informational purposes only. Readers of this document should contact their legal counsel to obtain advice with respect to any particular legal matter.
 
