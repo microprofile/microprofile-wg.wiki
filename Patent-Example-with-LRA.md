@@ -29,7 +29,7 @@ We collect patent permissions (grants) from contributors through the various con
 Long Running Actions (LRA) was a particularly long running spec as Emily very cleverly joked.  Here's how each option would play out with that spec:
 
 
-# OPTION A  The Eclipse Foundation Intelectual Property Policy  [Page 4](https://www.eclipse.org/org/documents/Eclipse_IP_Policy.pdf#) called Implementation Patent License
+# OPTION A:  The Eclipse Foundation Intelectual Property Policy  [Page 4](https://www.eclipse.org/org/documents/Eclipse_IP_Policy.pdf#) called Implementation Patent License
 
 LRA was started in May 2018 and people begin implementing it.  Any contributor who may have contributed some of their own patented ideas could potentially file a lawsuit against anyone implementing LRA up until the first Progress Review.  Per the EFSP a specification cannot go longer than one year without a Progress Review or Release Review, so as LRA was not ready for final would have been forced to complete a successful Progress Review no later than May of 2019.  Following the successful completion of that Progress Review, people implementing LRA and distributing that implementation for feedback can feel safer they won't be sued by another participant for patent infringement.  At least not over anything contributed up until May 2019.  When work continues and new potentially patented ideas are contributed, there is some potential for an infringement lawsuit over those new ideas.  Again the maximum allowed time without a review is one year, so potential to be sued over the post-May-2019 ideas would go away again in May 2020 when another Progress Review is forced.  After the successful May 2020 Progress Review vote, all implementors would be projected for the full two-years worth of potentially patented ideas.
 
@@ -48,7 +48,7 @@ In short, it is legally safe from a patent perspective to implement any specific
  - If you contributed a patented idea to LRA, you don't have the ability to say "people should only get permission to use this if they're fully LRA compliant."
 
 
-# OPTION B  The Eclipse Foundation Intelectual Property Policy [Page 4](https://www.eclipse.org/org/documents/Eclipse_IP_Policy.pdf#) called Compatible Patent License.
+# OPTION B:  The Eclipse Foundation Intelectual Property Policy [Page 4](https://www.eclipse.org/org/documents/Eclipse_IP_Policy.pdf#) called Compatible Patent License.
 
 LRA was started in May 2018 and people begin implementing it.  Any contributor who may have contributed some of their own patented ideas could potentially file a lawsuit against anyone implementing LRA up until the specification has passed a Release Review and the implementation has passed the corresponding LRA TCK.  The Progress Reviews in 2019 and 2020 would still provide patent permission "lock in" from the contributors to the Foundation and Working Group itself, but that would not flow to the LRA implementors (even if they were in the working group) and they would still have risk of a patent lawsuit from any contributor for the full three years that LRA was under development and continuing on afterwards until such time they were compliant with the LRA TCK.
 
