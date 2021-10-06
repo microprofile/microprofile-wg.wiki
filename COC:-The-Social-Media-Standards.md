@@ -29,11 +29,12 @@ First, let's go into the core basics of MP Social Media that continues to be 100
 
 2.  The MicroProfiler behind the access ought to set the MP twitter notifications to “push notifications” via his personal Twitter access to track the activities via @ of the MP twitter.
 
-**Do not activities**
+**Don't**
 
 Tweets don't focus on the Admin/Contributor “alone" activities with regards to MicroProfile
-3. There is no “I” on tweet messages 
-4. @MicroProfileIO is never used to engage/reply nor answer as a group to any tweet. **No exceptions**.
+
+3.  There is no “I” on tweet messages 
+4.  @MicroProfileIO is never used to engage/reply nor answer as a group to any tweet. **No exceptions**.
 
 # The 4 Ds - Part 2
 ### Twitter Contributing is an outbound communication only activity
