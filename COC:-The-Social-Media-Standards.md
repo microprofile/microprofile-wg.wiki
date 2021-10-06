@@ -22,24 +22,26 @@ First, let's go into the core basics of MP Social Media that continues to be 100
 * Create lists & build collections
 
 
-***  D4- Part 1
-Technically, an MP twitter contributor helps with 
+# D4- Part 1 
+### Technically, an MP twitter contributor helps with: 
+ 
 1.  the amplification of global MP Twitter mentions [@MicroProfileIO](https://twitter.com/MicroProfileIO) that in an effective manner, highlight the positive and valuable MicroProfiler activities. It covers all languages and regions. 
 
 2.  The MicroProfiler behind the access ought to set the MP twitter notifications to “push notifications” via his personal Twitter access to track the activities via @ of the MP twitter.
 
-**Don't Activities**
+**Do not activities**
 
-Tweets must never focus on the Admin/Contributor “alone" activities
-3. There is no “I” (that of the MicroProfiler amplifying the messages) on the MP retweets 
-4. @MicroProfileIO is never used to engage/reply nor answer as a group to any tweet. No exceptions.
+Tweets don't focus on the Admin/Contributor “alone" activities with regards to MicroProfile
+3. There is no “I” on tweet messages 
+4. @MicroProfileIO is never used to engage/reply nor answer as a group to any tweet. **No exceptions**.
 
 # The 4 Ds - Part 2
 ### Twitter Contributing is an outbound communication only activity
-* The A/C (Admin/Contributor) MicroProfilers owns what she/he says using his/her personal twitter account &  never hides behind the MP handle.
-* The A/C doesn’t send nor acknowledge private messages nor replies to private messages
-* The A/C never blocks anyone, no matter the reason
-* The A/C never follows
+
+1.  The A/C (Admin/Contributor) MicroProfilers owns what she/he says using his/her personal twitter account &  never hides behind the MP handle.
+2.  The A/C doesn’t send nor acknowledge private messages nor replies to private messages
+3.  The A/C never blocks anyone, no matter the reason
+4.  The A/C never follows
 
 
 ***
