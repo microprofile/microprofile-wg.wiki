@@ -17,6 +17,10 @@ With Triage access role a Contributor may perform actions such as:
 Before you start, you need to have an Eclipse user account (you can create one [here](https://accounts.eclipse.org/user/register)) and a GitHub user account (point your browser to [github.com](https://github.com/) and click ‘Sign up’). You must include your GitHub user ID in the profile of your Eclipse user account. You add this by logging into Eclipse (using your account credentials), then from the pull-down in the top menu, click ‘edit my account.’ Scroll down to the field ‘Github Username’ and add your GitHub user ID.
 
 ## Contributors Obtaining Triage Access in MPWG
+
+Triage access is available to all Eclipse projects -- it enables additional functionality at GitHub. There should be nothing to request of the Eclipse Web Admins.
+The designation of a Triage user is at the discretion of the project committer team.
+
 By virtue of your contributions, you may be granted Triage access by an existing project committer. If you want to proactively obtain Triage access, find a project committer to work with (you can see all the MicroProfiler committers from [here](https://projects.eclipse.org/projects/technology.microprofile/who)) and ask that committer if she/he is willing to add your user ID to the Triage ‘Contributors’. Triage provides a level of access that is greater than given to 'at large' community members but less than that of project committers.
 
 ## How Committers Grant Triage Access to Contributors
