@@ -44,4 +44,6 @@ Once the email is added, the form will link it to Eclipse Foundation account ID 
 In some cases, the contributor may receive e-mail messages requiring further action.  If you (the requestor) receive e-mail messages with further instructions from the Eclipse Web Master you must complete those steps before your access will be granted. 
 Once everything is done, you will receive an e-mail confirmation from ‘Eclipse Foundation’ with a subject similar to: _Eclipse Webmaster team has added you to the Eclipse Foundation team technology-microprofile-contributors_. Once you receive this notice, you are good to go!
 
-Triage access is a merit-feature for MicroProfile contributions. This is a wonderful enhancement that protects MPWG’s Openness and Low Barrier to Entry pillars as described in the [MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php).  If you agree with the Charter, check out how [you can be a part of this Open Source Project!](https://github.com/eclipse/microprofile/blob/master/CONTRIBUTING.adoc)
+***
+
+Triage access is a merit-feature for MicroProfile contributions that the community of Committers have chosen to use. This is a wonderful enhancement that protects MPWG’s Openness and Low Barrier to Entry pillars as described in the [MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php).  If you agree with the Charter, check out how [you can be a part of this Open Source Project!](https://github.com/eclipse/microprofile/blob/master/CONTRIBUTING.adoc)
