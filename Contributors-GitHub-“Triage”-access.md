@@ -2,7 +2,11 @@
 Triage provides enhanced capabilities for contributors who need to proactively manage issues and pull requests without write access to the associated GitHub repositories. 
 Since November 28th, 2019, the Eclipse Foundation Infrastructure has provided a mechanism for project committers to designate the “Triage” role to contributors (see the activity on [Bug 483563 - Allow assignment of Github issues to contributors](https://bugs.eclipse.org/bugs/show_bug.cgi?id=483563)). 
   
-All community members can create issues/pull requests and comment on issues/pull requests, Read access. Project committers have even greater access. (If you are interested, you can read more about [eclipsefdn-github-sync](https://github.com/EclipseFdn/eclipsefdn-github-sync#gaining-access-to-a-project) and the different access levels at GitHub from [Access permissions on GitHub](https://docs.github.com/en/get-started/learning-about-github/access-permissions-on-github)). 
+All community members can create issues/pull requests and comment on issues/pull requests, Read access. Project committers have even greater access. 
+
+***
+
+You can read more about the toolset that is responsible for synchronizing committers, contributors and settings across all Eclipse Foundation GitHub repositories and organizations via [eclipsefdn-github-sync](https://github.com/EclipseFdn/eclipsefdn-github-sync#gaining-access-to-a-project) There are different access levels at GitHub from [Access permissions on GitHub](https://docs.github.com/en/get-started/learning-about-github/access-permissions-on-github)). 
 
 With Triage access role a Contributor may perform actions such as:
 * Assign issues and pull requests
