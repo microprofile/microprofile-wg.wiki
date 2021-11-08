@@ -8,6 +8,8 @@ All community members can create issues/pull requests and comment on issues/pull
 
 You can read more about the toolset that is responsible for synchronizing committers, contributors and settings across all Eclipse Foundation GitHub repositories and organizations via [eclipsefdn-github-sync](https://github.com/EclipseFdn/eclipsefdn-github-sync#gaining-access-to-a-project) There are different access levels at GitHub from [Access permissions on GitHub](https://docs.github.com/en/get-started/learning-about-github/access-permissions-on-github)). 
 
+***
+
 With Triage access role a Contributor may perform actions such as:
 * Assign issues and pull requests
 * Apply or dismiss labels
@@ -16,6 +18,8 @@ With Triage access role a Contributor may perform actions such as:
 * Request pull request reviews
 * Lock and unlock discussions
 * Convert issues to discussions
+
+***
 
 ## Getting your Eclipse Foundation and Github Accounts 
 Before you start, you need to have an Eclipse user account (you can create one [here](https://accounts.eclipse.org/user/register)) and a GitHub user account (point your browser to [github.com](https://github.com/) and click ‘Sign up’). You must include your GitHub user ID in the profile of your Eclipse user account. You add this by logging into Eclipse (using your account credentials), then from the pull-down in the top menu, click ‘edit my account.’ Scroll down to the field ‘Github Username’ and add your GitHub user ID.
