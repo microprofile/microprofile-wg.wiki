@@ -44,6 +44,8 @@ Submit the agreements to the Eclipse Management Organization (EMO):  membership.
 
 * [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become MicroProfile Committers.  `The cost is $0`. >  If the individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
 
+* [Working Group Sponsorship Agreement](https://www.eclipse.org/org/workinggroups/sponsorship/working-group-sponsorship-agreement.pdf) All sponsorships are provided on a one-time basis. All sponsorship funds will be included in the working group’s annual budget, which is under the direction of the working group’s steering committee. While sponsorship funds are not earmarked for any particular expenditure, stated intentions by Sponsors for the use of their funds are welcome and the steering committee will endeavor to satisfy those intentions.
+
 > The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy his/her independent committer status without legal or economical barriers.  
 
 ## MPWG Committer Status
