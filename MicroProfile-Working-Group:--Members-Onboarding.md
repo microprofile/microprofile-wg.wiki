@@ -83,11 +83,6 @@ In the MPWG, any Organization can choose to gain access to Committer Status by *
 
 [Committer Representative Role Description](https://github.com/microprofile/microprofile-wg/wiki/Committer-Representative-Role-Description)
 
-* The MicroProfile Committer [group](https://projects.eclipse.org/projects/technology.microprofile/who) is presented by at least 1 Independent-MicroProfile Committer
-* The Rep nominations and Elections process use the MPWG calendar year with Q4 re-starting the election process.
-* The Committer Rep has a seat in the MPWG Steering Committee. **The Committer Rep can never use a Proxy**
-* The Rep ensures that processes are in place, such as tracing Committers' feedback & adding extra layers of transparency, enabling them to proactively ensure that when a vote is needed, **that vote cast** represents the voices of MicroProfile Committers. 
-
 >  The Rep can lose its seat. It is the responsibility of the MicroProfile Committers group to hold the Rep accountable.
 
 ## MicroProfile Working Group Specification Process
