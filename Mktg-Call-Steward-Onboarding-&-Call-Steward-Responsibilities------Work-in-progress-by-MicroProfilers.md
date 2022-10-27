@@ -3,15 +3,16 @@
 
 Thank you for contributing to MicroProfile!
 
-[Marketing Steward Responsibility](https://docs.google.com/spreadsheets/d/1gb2D8wPoXIrvmndMt0fP4jDYC61YuvBwVEFqVskywU8/edit#gid=1720520940)
- 
-## Contents:
-How to Request to Become a Call Steward
-How to Prepare to Host a Marketing Call as the Call Steward
-What to Do During the Call as the Call Steward
-How to Onboard a New Call Steward
+***
+Documentation: 
 
-How to Request to Become the Call Steward
+1. [Marketing Steward Responsibility spreadsheet](https://docs.google.com/spreadsheets/d/1gb2D8wPoXIrvmndMt0fP4jDYC61YuvBwVEFqVskywU8/edit#gid=1720520940)
+2. [Mktg-Call Steward Onboarding & Call Steward Responsibilities](https://docs.google.com/document/d/1ayqaFoXGeTZdneL6U9oekaZP3LPe7PapTlg7jh7eD3M/edit#heading=h.f48u5qcg1twv)
+ 
+***
+
+
+## How to Request to Become the Call Steward
 1. Review and sign the Eclipse Contributor Agreement, ECA
 2. Subscribe as a member to the 
 * MP marketing google forum 
@@ -31,8 +32,11 @@ How to Request to Become the Call Steward
 * Make sure Agenda+Meeting minutes is sent out on the MP Marketing mailing list (copy paste from the doc)
 3. Set up Agenda document for the next marketing meeting so that people can add topics and issues between meetings.
 
-
 ## Zoom Access
 1. What to Do During your Call as the Marketing Call Steward
 * Log into the Zoom meeting 5 minutes prior to the start of the call. Making sure you have Admin Zoom Access, [guidelines here](https://github.com/microprofile/microprofile-wg/wiki/MicroProfile-Zoom-Admin).  Joining the call prior to 10 minutes before the scheduled meeting will result in a "Waiting for host to start the meeting" message. 
 
+
+***
+# Keep in Mind:
+That it is ok to say No to owning tasks. There is no need to explain a NO when collaborating on MicroProfile tasks. Overcommiting is not adviceble while contributing to any open source project. Your time, your priorities. In MicroProfile is like a large puzzle and all the pieces can be picked up by anyone and placed in place. The time, the process etc depends on the MicroProfilers involved. :) 
