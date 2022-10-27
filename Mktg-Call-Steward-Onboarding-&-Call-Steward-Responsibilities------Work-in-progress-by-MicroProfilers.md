@@ -39,4 +39,4 @@ Documentation:
 
 ***
 # Keep in Mind:
-That it is ok to say No to owning tasks. There is no need to explain a NO when collaborating on MicroProfile tasks. Overcommiting is not adviceble while contributing to any open source project. Your time, your priorities. In MicroProfile is like a large puzzle and all the pieces can be picked up by anyone and placed in place. The time, the process etc depends on the MicroProfilers involved. :) 
+That it is ok to say No to owning tasks. There is no need to explain a NO when collaborating on MicroProfile tasks. Overcommiting is not adviceble while contributing to any open source project. Your time, your priorities. Contributing to MicroProfile is like working on a large puzzle where all the pieces can be picked up by anyone and put in place by zooming out and in. The time, the process... etc depends on the MicroProfilers involved and the pieces available. :) 
