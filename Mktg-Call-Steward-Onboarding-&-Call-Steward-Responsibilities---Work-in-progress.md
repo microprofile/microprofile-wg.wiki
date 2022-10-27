@@ -1,12 +1,11 @@
 # “Best way to learn is to help others.”
-### Continuously: Follow & improve the instructions. 
+## Continuously: Follow & improve the instructions. 
 
 Thank you for contributing to MicroProfile!
 
-Marketing Call Stewards Schedule 
-https://docs.google.com/spreadsheets/d/1gb2D8wPoXIrvmndMt0fP4jDYC61YuvBwVEFqVskywU8/edit#gid=0
-
-Contents:
+[Marketing Steward Responsibility](https://docs.google.com/spreadsheets/d/1gb2D8wPoXIrvmndMt0fP4jDYC61YuvBwVEFqVskywU8/edit#gid=1720520940)
+ 
+## Contents:
 How to Request to Become a Call Steward
 How to Prepare to Host a Marketing Call as the Call Steward
 What to Do During the Call as the Call Steward
@@ -23,10 +22,13 @@ Watch, create filters for the emails you will receive coming from the MP Marketi
 Setting up proper filtering is important so tasks and mentions won’t drown in other notifications
 It is also easier if you keep a track of new opened tickets and add them to the agenda (draft) right away.
 Wait for confirmation. In the meantime have a look at the MCSWD doc (linked here) for responsibilities of a steward.
-Use the git issues and the marketing forum (microprofile-marketing@googlegroups.com) or dependending on your preference the general forum (microprofile@googlegroups.com) to collaborate. 
-You name should be also be reflected here in the link https://docs.google.com/spreadsheets/d/1gb2D8wPoXIrvmndMt0fP4jDYC61YuvBwVEFqVskywU8/edit#gid=0
 
-Role: How to Prepare to Host a Marketing Call as the Call Steward
+## Google forums
+Use the git issues and the marketing forum (microprofile-marketing@googlegroups.com) or dependending on your preference the general forum (microprofile@googlegroups.com) to collaborate. 
+You name should be also be reflected here in the [Tab](https://docs.google.com/spreadsheets/d/1gb2D8wPoXIrvmndMt0fP4jDYC61YuvBwVEFqVskywU8/edit#gid=1720520940) listing the Year 
+
+## Role
+How to Prepare to Host a Marketing Call as the Call Steward
 Review responsibilities from this Mktg-Call Steward document (referred to as MCSWD doc). 
 Before the call:
 Make sure the agenda is sent out on Thursday/Friday (assuming call is on Monday) as a post to MP Marketing mailing list (aka Google forum/group). 
@@ -38,6 +40,7 @@ Set up Agenda document for the next marketing meeting so that people can add top
 
 
 
-Role: What to Do During your Call as the Marketing Call Steward
-Log into the Zoom meeting 5 minutes prior to the start of the call. Joining the call prior to 10 minutes before the scheduled meeting will result in a "Waiting for host to start the meeting" message. 
+Zoom Access
+What to Do During your Call as the Marketing Call Steward
+Log into the Zoom meeting 5 minutes prior to the start of the call. Making sure you have Admin Zoom Access, [guidelines here](https://github.com/microprofile/microprofile-wg/wiki/MicroProfile-Zoom-Admin).  Joining the call prior to 10 minutes before the scheduled meeting will result in a "Waiting for host to start the meeting" message. 
 
