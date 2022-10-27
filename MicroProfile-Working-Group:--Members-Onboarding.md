@@ -131,6 +131,7 @@ Any member assigned to the Steering Committee gains "edit-access" to:
 ## Expectations from the MPWG towards you to: 
 
 * Show up and add value
+* Contribute to the marketing activities and become a monthly Steward, guidelines and responsibilities [HERE](https://github.com/microprofile/microprofile-wg/wiki/Mktg-Call-Steward-Onboarding-&-Call-Steward-Responsibilities------Work-in-progress-by-MicroProfilers)
 * Keep in mind at all times when MP Contributing the [MicroProfile Working Group Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
 * Have a GitHub account & use it
 * Be comfortable with public & open communications that are recorded
