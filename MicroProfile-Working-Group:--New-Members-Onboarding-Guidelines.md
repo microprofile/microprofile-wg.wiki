@@ -34,20 +34,7 @@ Transparency of processes and how it applies to the MicroProfile ecosystem is th
 The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation.
 Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org 
 
-* [Relevant Agreements](https://microprofile.io/workinggroup/#mptab-agreements)
-**[Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php)> is required for any individual who wishes to contribute to an Eclipse project. `The cost is $0.` 
-
-
-** [Eclipse Membership Agreement](https://www.eclipse.org/org/documents/eclipse_membership_agreement.pdf)> required for organizations, for-profit or not-for-profit, that wish to join the Eclipse community or/& Working Group Project(s). [Eclipse Foundation Membership](https://www.eclipse.org/membership/#tab-fees) `Euro fees need to be paid yearly` 
-
-
-** [MPWG Participant Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement.pdf)> required for organizations. [MPWG Charter](https://www.eclipse.org/org/workinggroups/microprofile-charter.php) `yearly USD fees applies`.
-
-
-** [MPWG Individual Agreement](https://www.eclipse.org/org/workinggroups/wpga/microprofile-working-group-participation-agreement-individual.pdf)> required for independent Contributors who become MicroProfile Committers. `The cost is $0`. >  If the Individual is an employee, then the [Employer Consent Agreement](https://www.eclipse.org/legal/EmployerConsentAgreementForSpecificationProjects-v1.0.pdf)is necessary. 
-
-** [Working Group Sponsorship Agreement](https://www.eclipse.org/org/workinggroups/sponsorship/working-group-sponsorship-agreement.pdf) All sponsorships are provided on a one-time basis. All sponsorship funds will be included in the working group's annual budget, which is under the direction of the working group's steering committee. While sponsorship funds are not earmarked for any particular expenditure, stated intentions by Sponsors for the use of their funds are welcome, and the steering committee will endeavor to satisfy those intentions.
-
+* [Eclipse Foundation Working Group Agreements](https://microprofile.io/workinggroup/#mptab-agreements)
 > The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
 
 ## MPWG Committer Status
