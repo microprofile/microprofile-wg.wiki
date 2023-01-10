@@ -1,28 +1,24 @@
-Welcome, MicroProfile Contributor, Committer, Guest, or Organization!
+Welcome, MicroProfile Contributor, Committer, Guest, or Organization.
 
-Thank you for being ready to commit your time & resources to the MicroProfile Project!
-
-_You can choose to provide improvements to this document by forking the repo and submitting small PRs for review_
+Thank you for committing your time & resources to the MicroProfile Project!
 
 ***
 
 ## MicroProfile Working Group Charter
 
+As a member of the MPWG, upholding the MPWG Charter on each contribution is expected. 
 * [MPWG Charter ](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
 * MP calendar year is: ` January 1st to December 31st.`
 * [Yearly Program and Budget ](https://microprofile.io/workinggroup/#mptab-program-plan-budget)
+* [Prospectus](https://microprofile.io/workinggroup/#prospectus)
 * MicroProfile Working Group Websites are:
 1.  [MP.io](https://microprofile.io/workinggroup/) & 
 2.  [Eclipse Technology - MPWG listing](https://projects.eclipse.org/projects/technology.microprofile)
 
-
-As a member of the MPWG, upholding the MPWG Charter on each contribution is expected. 
-
 ## Communicating 
 
 Transparency of processes and how it applies to the MicroProfile ecosystem is everyone's responsibility.
-
-**Communicating & connecting early with the MicroProfile community matters when interested on investing time in the MicroProfile ecosystem**
+**Communicating & connecting early with the MicroProfile community matters when interested in investing time in the MicroProfile ecosystem**
 
 * [Project Email Forums](https://microprofile.io/workinggroup/#mptab-email-forums)
 * If you are an Organization, the MicroProfile Community expects you to introduce yourself, and your interests in the technology...  
@@ -44,7 +40,7 @@ The MicroProfile ecosystem doesn't assume that an independent MicroProfile contr
 
 ## MPWG Committer Status
 
-The MicroProfile Community has chosen to keep its Committer Nominations transparent throughout the years while using the Eclipse Foundation [Becoming a Committer Road](https://www.eclipse.org/membership/become_a_member/committer.php). 
+The MicroProfile Community keeps its Committer Nominations transparent throughout the years while using the Eclipse Foundation [Becoming a Committer Road](https://www.eclipse.org/membership/become_a_member/committer.php). 
 
 * Only MicroProfile Committers can formally submit [Committer Nominations](https://projects.eclipse.org/projects/technology.microprofile/nominate/CM). Thank MicroProfile Contributors for their efforts in the ecosystem. 
 * The Nomination criteria are focused on formal examples of tasks completed that have been instrumental to MicroProfile.
@@ -68,10 +64,9 @@ In the MPWG, any Organization can choose to gain access to Committer Status by *
 
 ## MPWG Steering Committee - [The Body](https://microprofile.io/workinggroup/#mptab-members)
 
-* The Body is the Steward, and as such, it does its best to keep its power in check. The Contributing Community is the driving force in everything MicroProfile. **By Community, For Community**! 
-* The Body meets a minimum of 4 times per year. 
-* There is no hierarchy, no bosses.
-* Anyone can attend the calls and contribute to the discussion as stated in the MPWG Charter
+* The Body is MicroProfile Steward.  The Contributing Community is the driving force in everything MicroProfile. **By Community, For Community**
+* The Body meets a minimum of 4 times per year. On such calls, there are no ballots or voting. Electronic ballots are prioritized. 
+* Anyone can attend the calls and contribute to the discussion.
 
 ## MPWG Committer Representative
 
