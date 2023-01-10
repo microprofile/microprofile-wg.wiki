@@ -9,33 +9,38 @@ _You can choose to provide improvements to this document by forking the repo and
 ## MicroProfile Working Group Charter
 
 * [MPWG Charter ](https://www.eclipse.org/org/workinggroups/microprofile-charter.php)
-* The MPWG uses the calendar year: ` January 1st to December 31st.`
-* MicroProfile Working Group [website page](https://microprofile.io/workinggroup/) & [Eclipse Technology - MPWG listing](https://projects.eclipse.org/projects/technology.microprofile)
+* MP calendar year is: ` January 1st to December 31st.`
+* [Yearly Program and Budget ](https://microprofile.io/workinggroup/#mptab-program-plan-budget)
+* MicroProfile Working Group Websites are:
+1.  [MP.io](https://microprofile.io/workinggroup/) & 
+2.  [Eclipse Technology - MPWG listing](https://projects.eclipse.org/projects/technology.microprofile)
 
-As a member of the MPWG, you have agreed to uphold the MPWG Charter each time to contribute to the MicroProfile Project. 
+
+As a member of the MPWG, upholding the MPWG Charter on each contribution is expected. 
 
 ## Communicating 
 
-Transparency of processes and how it applies to the MicroProfile ecosystem is the responsibility of all MicroProfilers.
+Transparency of processes and how it applies to the MicroProfile ecosystem is everyone's responsibility.
 
-**Communicating & connecting early with the MicroProfile community matters to anyone interested in investing time in the MicroProfile ecosystem**
+**Communicating & connecting early with the MicroProfile community matters when interested on investing time in the MicroProfile ecosystem**
 
 * [Project Email Forums](https://microprofile.io/workinggroup/#mptab-email-forums)
-* If you are an Organization, the MicroProfile Community expects you to introduce yourself, your interests in the technology...  
+* If you are an Organization, the MicroProfile Community expects you to introduce yourself, and your interests in the technology...  
 * There is no need to wait for the countersigned agreement to return to you to inform the MP community, via its google forum, about the submission of the legal agreements and much more. 
 * If you are a Contributor, saying Hi and stating why you care has value.  
 
 ## Legal Agreements:
 
-1. Review the agreements, 
+1. Review the agreements 
 2. Ask questions to the MicroProfile Community 
 3. Improve the agreements by submitting "bugs" to fix issues with any Eclipse Agreement via [Bugzilla for Working Groups](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Working%20Groups&component=MicroProfile) 
 
-The legal agreements below are signed and completed between the Individual or the Organization and the Eclipse Foundation.
+The legal agreements signed and completed between the Individual or the Organization and the Eclipse Foundation.
 Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org 
 
 * [Eclipse Foundation Working Group Agreements](https://microprofile.io/workinggroup/#mptab-agreements)
-> The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
+**Important:**
+The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
 
 ## MPWG Committer Status
 
