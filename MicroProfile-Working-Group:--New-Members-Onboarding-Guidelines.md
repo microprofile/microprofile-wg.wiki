@@ -89,7 +89,7 @@ The MicroProfile Working Group exists to ensure that the MicroProfile Releases f
 Your Organization must choose a Primary and Alternate as the two members participating in the MPWG Steering Committee. Without at least 1 individual assigned, the Member cannot vote or formally shape the project's future via Steering Committee ballots. Explanation of acceptable active Membership [Aceptable and not acceptable voting by new Members](https://www.eclipse.org/lists/microprofile-wg/msg01781.html)
 
 * Submit the 2 Admins' contacts' full names and formal email addresses to the MPWG email address `microprofile-wg@eclipse.org`.
-* When neither the Primary nor Alternate is available, your company can choose **a Proxy** to join the Steering Committee meetings and submit a vote. 
+* When neither the Primary nor Alternate is available, your company can choose **a Proxy** to join the Steering Committee meetings and, when applicable, submit a vote during the call, rare. 
 
 
 ## Gain access to MPWG systems:
