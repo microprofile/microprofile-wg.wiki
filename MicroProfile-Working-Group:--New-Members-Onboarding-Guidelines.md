@@ -135,5 +135,5 @@ Any member assigned to the Steering Committee gains "edit access" to:
 # Remember
 If we wanted to keep everyone happy, we wouldn't be contributing to Open-Source. We would be selling ice cream instead. - Amelia!
 ---
-**MicroProfilers' goal is to create value**
+
 
