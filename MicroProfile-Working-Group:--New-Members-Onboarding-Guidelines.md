@@ -118,7 +118,7 @@ Any member assigned to the Steering Committee gains "edit access" to:
 * Ask questions via MP forums
 * Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles) to your internal calendar and set reminders to attend diverse project meetings
 * Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
-* Participate on [MP social Media activities](https://microprofile.io/workinggroup/#mptab-social) and [https://microprofile.io/workinggroup/#mptab-branding](Branding )
+* Participate on [MP social Media activities](https://microprofile.io/workinggroup/#mptab-social) and [Branding](https://microprofile.io/workinggroup/#mptab-branding)
 
 ## Member delivers to the MPWG
 
