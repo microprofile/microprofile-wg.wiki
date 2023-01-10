@@ -26,7 +26,6 @@ Transparency of processes and how it applies to the MicroProfile ecosystem is ev
 
 * [Project Email Forums](https://microprofile.io/workinggroup/#mptab-email-forums)
 * If you are an Organization, the MicroProfile Community expects you to introduce yourself, and your interests in the technology...  
-* There is no need to wait for the countersigned agreement to return to you to inform the MP community, via its google forum, about the submission of the legal agreements and much more. 
 * If you are a Contributor, saying Hi and stating why you care has value.  
 
 ## Legal Agreements:
@@ -35,12 +34,12 @@ Transparency of processes and how it applies to the MicroProfile ecosystem is ev
 2. Ask questions to the MicroProfile Community 
 3. Improve the agreements by submitting "bugs" to fix issues with any Eclipse Agreement via [Bugzilla for Working Groups](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Working%20Groups&component=MicroProfile) 
 
-The legal agreements signed and completed between the Individual or the Organization and the Eclipse Foundation.
-Submit the agreements to the Eclipse Management Organization (EMO):  membership.coordination@eclipse-foundation.org 
+The legal agreements signed and completed between the Individual or the Organization and the Eclipse Foundation must be submitted to membership.coordination@eclipse-foundation.org 
 
 * [Eclipse Foundation Working Group Agreements](https://microprofile.io/workinggroup/#mptab-agreements)
-**Important:**
-The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
+**Contributing Note**
+
+* The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
 
 ## MPWG Committer Status
 
