@@ -37,9 +37,10 @@ Transparency of processes and how it applies to the MicroProfile ecosystem is ev
 The legal agreements signed and completed between the Individual or the Organization and the Eclipse Foundation must be submitted to membership.coordination@eclipse-foundation.org 
 
 * [Eclipse Foundation Working Group Agreements](https://microprofile.io/workinggroup/#mptab-agreements)
-**Contributing Note**
+---
 
-* The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
+**Contributing Note**
+The MicroProfile ecosystem doesn't assume that an independent MicroProfile contributor's employer will join the Eclipse Foundation and the MPWG. The Employer Consent Agreement `is a 2-page Agreement created in Feb 2020 by the Jakarta EE Working Group` that provides anyone in the Eclipse Community the flexibility to enjoy independent committer status without legal or economic barriers.  
 
 ## MPWG Committer Status
 
