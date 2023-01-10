@@ -118,38 +118,22 @@ Any member assigned to the Steering Committee gains "edit access" to:
 * Ask questions via MP forums
 * Import the [MicroProfile Calendar](https://calendar.google.com/calendar/embed?src=gbnbc373ga40n0tvbl88nkc3r4%40group.calendar.google.com&ctz=America%2FLos_Angeles) to your internal calendar and set reminders to attend diverse project meetings
 * Watch & contribute to the [Marketing repository](https://github.com/eclipse/microprofile-marketing)
-* Participate on [MP social Media activities](https://microprofile.io/workinggroup/#mptab-social) and [Branding](https://microprofile.io/workinggroup/#mptab-branding)
+* Participate on [MP Social(https://microprofile.io/workinggroup/#mptab-social) and [Branding](https://microprofile.io/workinggroup/#mptab-branding)
 
 ## Member delivers to the MPWG
 
 ### Organizations required items:
 1. MPWG website page: Submit your company logo in the [(MPWG Drive)](https://drive.google.com/drive/u/0/folders/1T8-qm8q0vb-94g4J2JifCEkM8FlaV0Hk)by informing via a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues) created by you.
-2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues)
+2. MPWG website page: Submit your company quote [(MPWG Quote Submission Guidelines) ](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials)via the creation of a [Mktg Git Issue](https://github.com/eclipse/microprofile-marketing/issues). Example of quotes [Testimonials](https://microprofile.io/workinggroup/#testimonials)
 
 ### All Members nice to have items:
 * Blogging about your onboarding into MicroProfile
 * Becoming an MP WordPress [Content Contributor/Editor Guidelines](https://github.com/microprofile/wpsite) to original and crossposting knowledge
 * Participate as interviewee & interviewer in the [MicroProfiler to MicroProfiler Onboarding Interview Blog Series](https://github.com/eclipse/microprofile-marketing/wiki/GUIDELINES:-Onboarding-into-MicroProfile-Interview)
-* MPWG website page: Contributor/Committer [MicroProfiler Quote Guidelines](https://github.com/eclipse/microprofile-marketing/wiki/Quote-Submissions-Guidelines:-MicroProfiler-Testimonials), examples [https://microprofile.io/workinggroup/#testimonials](MicroProfilers' Quotes)
-
 
 ***
-# Remember:
+# Remember
 If we wanted to keep everyone happy, we wouldn't be contributing to Open-Source. We would be selling ice cream instead. - Amelia!
- 
+---
 **MicroProfilers' goal is to create value**
 
-Solving issues requires skills, high confidence levels, and staying grounded. 
-Humility to accept what we know **`(check the four questions below) `** leads to greater empathy when collaborating with others.  
-Proactively learning, humility, and confidence are the best companions for any open-source ecosystem where respect is everything.
-
-When providing or receiving feedback, especially when the MicroProfiler adamantly disagree(s) with major/minor issues, how much are you willing to understand the other side of the arguments alongside your arguments? Let's remember to direct feedback on the actions completed. Feedback should never be seen or taken as a personal attack.
-
-The four questions below have the power to lower our "**pickiness**" to try stuff and fail fast without bothersome shields. If kept in mind, they can increase our composure and enhance any MicroProfiler's collaboration:
-
-1. What are the limits on what I can do alone? 
-2. What are the limits of what I can bring to the table?
-3. What are the limits of what we have tried so far?
-4. Do I have the freedom to quit?  
-
-## **Let's have fun together**
