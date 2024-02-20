@@ -26,7 +26,7 @@ MicroProfile is a sub-project of the Technology Project.
 
 ## Links
 
--   [Eclipse MicroProfile home
+-   [MicroProfile home
     page](http://www.eclipse.org/microprofile)
 -   [microprofile.io home page](http://microprofile.io)
 -   [Source code](sourcecode "wikilink")
