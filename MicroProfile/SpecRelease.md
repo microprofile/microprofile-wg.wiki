@@ -5,7 +5,7 @@
     -   Check that your future delivery meets the [Specification
         Delivery Checklist](SpecChecklist "wikilink")
 -   [How to perform a
-    release](SpecRelease/Release "wikilink")
+    release](Release "wikilink")
 
 ## Eclipse Release Process
 
