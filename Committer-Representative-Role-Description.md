@@ -38,3 +38,16 @@ Are you interested in becoming a MPCR, getting heavily involved in evolving the 
 
 First, you have to become a Committer for the [MicroProfile project](https://projects.eclipse.org/projects/technology.microprofile) under the Eclipse Foudnation, if you are not already. After that, you are eligible to become an MPCR.
 Once a year in December, the MPCR’s elections are run. The election is communicated on the Google Group [forum](https://groups.google.com/g/microprofile) where you can make your interest clear by responding that you are interested in becoming the new MPCR. After that, a bio will be devised for every candidate that has responded, before opening the elections for every committer on the project. The result of this election will define the new MPCR for the next year (January 1st through Decemeber 31st).
+
+# Recurring seat/elections
+
+Now, I'm curious about the nomination process for other Steering Committee members from companies. I don't recall if they've been asked to re-nominate themselves as well. how the process might differ for them compared to the Committer Representative role?
+
+See: [MicroProfile Working Group: New Members Onboarding Guidelines](https://github.com/microprofile/microprofile-wg/wiki/MicroProfile-Working-Group:--New-Members-Onboarding-Guidelines)
+
+Corporate members are automatically granted a seat on the Steering Committee, eliminating the need for an election process.
+
+Only the Committer Member Rep is elected. Nominations are required, and self-nominations are encouraged. To declare interest, please post on the general mailing list.
+
+Companies' memberships auto-renew at the end of the year with January 1st-Dec 31 MP year. If a member no longer wishes to be a part of the group, it must contact the EMO via writing, or the member can use the MPWG mailing list and state that it will not renew.  A member doesn't have to explain why to the group or the foundation. 
+
